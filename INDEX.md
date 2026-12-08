@@ -9,4 +9,5 @@
 | 2026-11-17 | `phasors` | 相量与复数运算（Phasors and Complex Arithmetic） | [sheets/phasors.md](sheets/phasors.md) |
 | 2026-11-24 | `three-phase-power` | 三相功率（Three-Phase Power） | [sheets/three-phase-power.md](sheets/three-phase-power.md) |
 | 2026-12-01 | `power-factor` | 功率因数与补偿（Power Factor and Compensation） | [sheets/power-factor.md](sheets/power-factor.md) |
+| 2026-12-08 | `transformer-equiv` | 变压器等效电路（Transformer Equivalent Circuit） | [sheets/transformer-equiv.md](sheets/transformer-equiv.md) |
 <!-- 自动化在此表追加新行，最新在下 -->

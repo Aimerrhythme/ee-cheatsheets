@@ -11,7 +11,7 @@
 | 5 | `phasors` | 相量与复数运算 | done | 极坐标 ↔ 直角坐标 |
 | 6 | `three-phase-power` | 三相功率 | done | P/Q/S，星/三角 |
 | 7 | `power-factor` | 功率因数与补偿 | done | 电容补偿计算 |
-| 8 | `transformer-equiv` | 变压器等效电路 | todo | 折算 |
+| 8 | `transformer-equiv` | 变压器等效电路 | done | 折算 |
 | 9 | `symmetrical-components` | 对称分量法 | todo | 正负零序 |
 | 10 | `laplace-basics` | 拉氏变换常用对 | todo | 电路/控制 |
 | 11 | `second-order-system` | 二阶系统指标 | todo | ζ、ωn、超调 |
