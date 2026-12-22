@@ -11,4 +11,5 @@
 | 2026-12-01 | `power-factor` | 功率因数与补偿（Power Factor and Compensation） | [sheets/power-factor.md](sheets/power-factor.md) |
 | 2026-12-08 | `transformer-equiv` | 变压器等效电路（Transformer Equivalent Circuit） | [sheets/transformer-equiv.md](sheets/transformer-equiv.md) |
 | 2026-12-15 | `symmetrical-components` | 对称分量法（Symmetrical Components） | [sheets/symmetrical-components.md](sheets/symmetrical-components.md) |
+| 2026-12-22 | `laplace-basics` | 拉氏变换常用对（Common Laplace Transform Pairs） | [sheets/laplace-basics.md](sheets/laplace-basics.md) |
 <!-- 自动化在此表追加新行，最新在下 -->
