@@ -14,6 +14,6 @@
 | 8 | `transformer-equiv` | 变压器等效电路 | done | 折算 |
 | 9 | `symmetrical-components` | 对称分量法 | done | 正负零序 |
 | 10 | `laplace-basics` | 拉氏变换常用对 | done | 电路/控制 |
-| 11 | `second-order-system` | 二阶系统指标 | todo | ζ、ωn、超调 |
+| 11 | `second-order-system` | 二阶系统指标 | done | ζ、ωn、超调 |
 | 12 | `pid-tuning` | PID 整定口诀 | todo | Z-N 等 |
 | 13 | `clarke-park` | Clarke / Park 变换 | todo | abc→αβ→dq |
