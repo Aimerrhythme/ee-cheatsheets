@@ -1,5 +1,11 @@
 # ee-cheatsheets · 电气术语与公式速查
 
+## English quick start
+
+Concise formula sheets for teaching electrical engineering. Open the [index](INDEX.md), check [the THD definition](sheets/thd.md), then [measure harmonic distortion in Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb). Use the [LC filter case](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/lc-harmonic-filter) to discuss how an actual circuit changes the spectrum.
+
+## 中文使用说明
+
 **一页纸**速查表：每张只讲一个主题，公式 + 典型数值 + 课堂提示，适合打印或手机翻看。
 
 ## 目录

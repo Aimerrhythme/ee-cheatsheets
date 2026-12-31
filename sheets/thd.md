@@ -68,3 +68,9 @@ $p$ 脉波整流器的特征谐波为 $h = kp \pm 1$（$k = 1, 2, \ldots$）。�
 
 - [IEEE 519-2022](https://standards.ieee.org/ieee/519/10677/) — 谐波限值原文（电压 THD 与电流 TDD）
 - [Total harmonic distortion（Wikipedia）](https://en.wikipedia.org/wiki/Total_harmonic_distortion) — THD 定义与有效值关系
+
+## 配套实验
+
+[样本与单位](https://github.com/Aimerrhythme/ee-open-data-samples/tree/main/datasets/harmonic-waveform) → [在 Colab 复算 THD](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) → [LC 单调谐滤波案例](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/lc-harmonic-filter)
+
+先由 3、5、7 次谐波幅值占比 8%、20%、12% 计算理想值，再与含噪声的合成电流比较。Notebook 限定在第 2 到 7 次谐波，用于演示定义。
